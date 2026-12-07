@@ -1,0 +1,8 @@
+room_number,room_type,price_per_night,status
+101,Standard,89.00,Available
+102,Standard,95.00,Available
+201,Deluxe,145.00,Available
+202,Deluxe,155.00,Available
+301,Suite,240.00,Occupied
+302,Suite,265.00,Available
+1,Suite,1500.00,Available

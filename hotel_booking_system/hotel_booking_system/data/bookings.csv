@@ -1,0 +1,5 @@
+booking_id,guest_id,room_number,check_in,check_out,status
+B001,G001,101,2027-01-15,2027-01-18,Booked
+B002,G002,301,2026-12-03,2026-12-09,Checked-In
+B003,G003,201,2026-11-10,2026-11-12,Checked-Out
+B004,G004,102,2027-02-04,2027-02-06,Cancelled

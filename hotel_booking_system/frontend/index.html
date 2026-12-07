@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hotel Room Booking</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">H</span>
+        <div>
+          <strong>Hotel Booking</strong>
+          <small>Management</small>
+        </div>
+      </div>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#dashboard" data-route="dashboard">Dashboard</a>
+        <a href="#rooms" data-route="rooms">Rooms</a>
+        <a href="#guests" data-route="guests">Guests</a>
+        <a href="#availability" data-route="availability">Availability</a>
+        <a href="#bookings" data-route="bookings">Bookings</a>
+        <a href="#reports" data-route="reports">Reports</a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <header class="mobile-header">
+        <button type="button" id="menu-toggle" aria-expanded="false" aria-controls="sidebar">Menu</button>
+      </header>
+      <div id="page" tabindex="-1"></div>
+    </main>
+  </div>
+
+  <div id="toast-region" class="toast-region" role="status" aria-live="polite"></div>
+  <div id="bill-modal" class="modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <section class="modal-card" role="dialog" aria-modal="true" aria-labelledby="bill-title">
+      <div class="modal-header">
+        <h2 id="bill-title">Itemized Bill</h2>
+        <button type="button" class="icon-button" data-close-modal aria-label="Close bill">Close</button>
+      </div>
+      <div id="bill-content"></div>
+      <div class="modal-actions">
+        <button type="button" id="print-bill" class="secondary-button">Print</button>
+        <button type="button" class="primary-button" data-close-modal>Done</button>
+      </div>
+    </section>
+  </div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>
